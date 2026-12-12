@@ -36,7 +36,7 @@
     "@iconify-json/line-md": "^1.2.16",
     "@iconify-json/material-symbols": "^1.2.102",
     "@iconify-json/simple-icons": "^1.2.105",
-    "@iconify/svelte": "^5.2.4",
+    "@iconify/svelte": "^5.2.5",
     "@swup/astro": "^1.8.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",

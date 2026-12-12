@@ -246,8 +246,8 @@ importers:
         specifier: ^1.2.105
         version: 1.2.106
       '@iconify/svelte':
-        specifier: ^5.2.4
-        version: 5.2.4(svelte@5.60.2)
+        specifier: ^5.2.5
+        version: 5.2.5(svelte@5.60.2)
       '@swup/astro':
         specifier: ^1.8.0
         version: 1.8.0(rolldown@1.4.0)(supports-color@7.2.0)
@@ -1372,8 +1372,8 @@ packages:
   '@iconify-json/simple-icons@1.2.106':
     resolution: {integrity: sha512-vN9TaRtJC/tF+reZQplrgRjHn3M88End8R0+vX6Oe+eY9j+MkM+PZoLKOe/F3azT3F4mMeYZUCcMzIC66uSrSA==}
 
-  '@iconify/svelte@5.2.4':
-    resolution: {integrity: sha512-rKIsZikeLb2D30WaOoA/B5ggwm9KelOu0gXizmPHCjcwBNNm6+AGi+16gQ9HNEfm6MvMQqEuGKcp068ZeAsiNw==}
+  '@iconify/svelte@5.2.5':
+    resolution: {integrity: sha512-NaWPXgANsGqPgWFO09vAvHBVmQLlsasDnkLijiNKroh/HU7kpRthFh25yF1HSLBKVtmlg2UFPbYEncTJQCUi4Q==}
     peerDependencies:
       svelte: '>5.0.0'
 
@@ -7159,7 +7159,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify/svelte@5.2.4(svelte@5.60.2)':
+  '@iconify/svelte@5.2.5(svelte@5.60.2)':
     dependencies:
       '@iconify/types': 2.0.0
       svelte: 5.60.2
