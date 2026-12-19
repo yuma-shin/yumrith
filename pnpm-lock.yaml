@@ -183,7 +183,7 @@ settings:
 
 overrides:
   '@swup/plugin@^3.0.0': ^4.0.0
-  '@tailwindcss/typography>postcss-selector-parser': ^6.1.5
+  '@tailwindcss/typography>postcss-selector-parser': ^7.2.1
   css-what@<8.1.0: ^8.1.0
   stylus>glob: ^14.0.6
   micromark-extension-math>katex: ^0.19.1
@@ -2917,10 +2917,6 @@ packages:
     peerDependencies:
       postcss: ^8.4
 
-  postcss-selector-parser@6.1.6:
-    resolution: {integrity: sha512-BK87/Qgti3DIcgS2PaCVoteFIkjIFvCJBizZDIVSjdlFNg4Jv+SRqbN2JONb/qQUH4ZFqfXYF+izg15W2HVRvA==}
-    engines: {node: '>=4'}
-
   postcss-selector-parser@7.2.1:
     resolution: {integrity: sha512-GwxlMgTTXwIom+ebC7an3k6RaJDwklRQQnfiXsLPGicu8FYV/k/+1/9YY2OU2+r938H2t4X0TDxoif+HP2rjzQ==}
     engines: {node: '>=4'}
@@ -4818,7 +4814,7 @@ snapshots:
 
   '@tailwindcss/typography@0.5.20(tailwindcss@4.3.5)':
     dependencies:
-      postcss-selector-parser: 6.1.6
+      postcss-selector-parser: 7.2.1
       tailwindcss: 4.3.5
 
   '@tailwindcss/vite@4.3.5(vite@8.4.2(@types/node@25.5.0)(jiti@2.7.0)(stylus@0.64.0)(yaml@2.8.3))':
@@ -6658,10 +6654,6 @@ snapshots:
       '@csstools/selector-specificity': 6.0.1(postcss-selector-parser@7.2.1)
       postcss: 8.5.34
       postcss-selector-parser: 7.2.1
-
-  postcss-selector-parser@6.1.6:
-    dependencies:
-      util-deprecate: 1.0.2
 
   postcss-selector-parser@7.2.1:
     dependencies:
