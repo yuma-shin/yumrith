@@ -332,7 +332,7 @@ importers:
         specifier: ^2.19.0
         version: 2.19.0
       satori:
-        specifier: ^0.67.0
+        specifier: ^0.67.1
         version: 0.67.1
       sharp:
         specifier: ^0.35.6
